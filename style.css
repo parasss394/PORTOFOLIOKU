@@ -149,8 +149,15 @@ h1 {
 .tingkat { margin-top: 18px; color: var(--lembut); }
 
 /* ---------- Project ---------- */
-.project { max-width: 620px; }
-.project .besar { margin: 22px 0 28px; }
+.daftar-project { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3vw, 44px); margin-top: clamp(36px, 5vw, 64px); }
+.project a { display: block; text-decoration: none; }
+.project img { width: 100%; clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px); transition: transform .25s ease-out; }
+.project a:hover img { transform: translateY(-6px); }
+.project h3 { font-size: 1.6rem; margin: 20px 0 8px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.project p { max-width: 52ch; color: var(--lembut); }
+
+/* ---------- Tentang website ini ---------- */
+.situs .besar { margin: 22px 0 28px; }
 .pilihan { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
 .pilihan button { background: #3350e6; color: #fff; }
 .pilihan button:hover { background: #4a66f5; }
@@ -190,7 +197,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8p
     .foto { height: auto; width: min(88%, 420px); margin: -3vw auto 0; align-self: center; }
     .sapa { order: 3; max-width: none; margin: 0 calc(var(--tepi) * -1); padding: 26px var(--tepi) 34px; background: #0c1f9c; }
 
-    .daftar-project { padding-bottom: 88vw; }
+    .daftar-project { grid-template-columns: 1fr; gap: 48px; }
+    .situs { padding-bottom: 88vw; }
     .lomba { grid-template-columns: 1fr; }
     .balik .poster { order: 0; }
     .jalur { grid-template-columns: 1fr; gap: 40px; }

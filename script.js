@@ -124,12 +124,12 @@ function letak() {
         }
         return { x: Math.min(lebar * 0.73, lebar / 2 + 330), y: tinggi * 0.52, r: Math.min(tinggi * 0.4, lebar * 0.27), alfa: 1 };
     }
-    if (hp && id === "Project") {
+    if (hp && id === "Situs") {
         // Di HP, bentuk ditaruh di ruang kosong bawah tombol
         return { x: lebar * 0.5, y: aktif.getBoundingClientRect().bottom - lebar * 0.45, r: lebar * 0.36, alfa: 1 };
     }
     if (hp) return { x: lebar * 0.5, y: tinggi * 0.5, r: lebar * 0.4, alfa: 0.22 };
-    if (id === "Tentangsaya" || id === "Project") return { x: lebar * 0.77, y: tinggi * 0.5, r: Math.min(tinggi * 0.32, lebar * 0.19), alfa: 1 };
+    if (id === "Tentangsaya" || id === "Situs") return { x: lebar * 0.77, y: tinggi * 0.5, r: Math.min(tinggi * 0.32, lebar * 0.19), alfa: 1 };
     return { x: lebar * 0.5, y: tinggi * 0.5, r: tinggi * 0.4, alfa: 0.22 };
 }
 
@@ -195,7 +195,7 @@ function saatScroll() {
     if (baru !== aktif) {
         aktif = baru;
         pilihBentuk(aktif.dataset.bentuk);
-        document.querySelectorAll(".menu a").forEach((a) => a.classList.toggle("aktif", a.hash === "#" + aktif.id));
+        document.querySelectorAll(".menu a").forEach((a) => a.classList.toggle("aktif", a.hash === "#" + (aktif.dataset.menu || aktif.id)));
     } else if (tanpaGerak) {
         gambar(0);
     }
