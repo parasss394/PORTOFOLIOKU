@@ -127,9 +127,10 @@ h1 {
 /* Latar lebih gelap selebar layar, menjadi "lantai" untuk foto di atasnya */
 .tentang { background: rgb(7 13 74 / .32); box-shadow: 0 0 0 100vmax rgb(7 13 74 / .32); clip-path: inset(0 -100vmax); }
 .kolom { max-width: 640px; }
-.tentang .besar { margin: 24px 0 48px; }
+.cerita { display: grid; gap: 18px; margin: 24px 0 48px; }
+.penutup { margin-top: 36px; }
 .keahlian { margin-top: 12px; }
-.keahlian div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid var(--garis); }
+.keahlian div { display: grid; grid-template-columns: 11rem 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid var(--garis); }
 .keahlian dt { color: var(--terang); font-weight: 700; }
 
 /* ---------- Prestasi ---------- */
