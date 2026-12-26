@@ -7,7 +7,7 @@
     <meta name="description" content="Portofolio Farras Al Abiy, siswa SMK IDN Boarding School Solo yang belajar web development.">
     <meta name="theme-color" content="#1233d6">
     <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 
 <body>
@@ -25,6 +25,7 @@
         <nav id="menu" class="menu" aria-label="Menu utama">
             <a href="#Tentangsaya">Tentang saya</a>
             <a href="#Prestasi">Prestasi</a>
+            <a href="#Sertifikat">Sertifikat</a>
             <a href="#Project">Project</a>
             <a href="#Pendidikan">Pendidikan</a>
             <a href="#Kontak">Kontak</a>
@@ -85,6 +86,35 @@
                     <p class="tingkat">Tingkat Kecamatan<br>28 Oktober 2025</p>
                 </div>
             </article>
+        </section>
+
+        <!-- ========== SERTIFIKAT ==========
+             Untuk menambah sertifikat, salin satu <article class="project"> lalu ganti isinya. -->
+        <section class="sertifikat" id="Sertifikat" data-bentuk="bintang">
+            <h2>Sertifikat</h2>
+            <div class="daftar-project">
+                <article class="project">
+                    <a class="perbesar" href="images/sertifikat-css.webp">
+                        <img src="images/sertifikat-css.webp" width="1400" height="1067" loading="lazy" alt="Sertifikat HackerRank CSS (Basic) atas nama Farras Al Abiy">
+                        <h3>CSS (Basic)</h3>
+                    </a>
+                    <p>Lulus tes sertifikasi keahlian HackerRank, 5 November 2026.</p>
+                </article>
+                <article class="project">
+                    <a class="perbesar" href="images/sertifikat-javascript.webp">
+                        <img src="images/sertifikat-javascript.webp" width="1400" height="1067" loading="lazy" alt="Sertifikat HackerRank JavaScript (Basic) atas nama Farras Al Abiy">
+                        <h3>JavaScript (Basic)</h3>
+                    </a>
+                    <p>Lulus tes sertifikasi keahlian HackerRank, 5 November 2026.</p>
+                </article>
+                <article class="project">
+                    <a class="perbesar" href="images/sertifikat-ospanesia.webp">
+                        <img src="images/sertifikat-ospanesia.webp" width="1271" height="900" loading="lazy" alt="Piagam penghargaan OSPANESIA 2026, peraih medali emas bidang Bahasa Inggris">
+                        <h3>Medali Emas Bahasa Inggris</h3>
+                    </a>
+                    <p>Olimpiade Sains Pahlawan Presmanesia Nasional (OSPANESIA) 2026, jenjang SMA, MA, dan SMK.</p>
+                </article>
+            </div>
         </section>
 
         <!-- ========== PROJECT ==========
@@ -171,6 +201,12 @@
         <a href="#Beranda">Kembali ke atas</a>
     </footer>
 
-    <script src="script.js?v=2"></script>
+    <!-- Jendela untuk memperbesar sertifikat -->
+    <dialog id="lihat" aria-label="Sertifikat">
+        <button class="tombol" id="tutup-lihat">Tutup</button>
+        <img src="data:," alt="">
+    </dialog>
+
+    <script src="script.js?v=3"></script>
 </body>
 </html>

@@ -236,3 +236,21 @@ if (!tanpaGerak && matchMedia("(hover: hover)").matches) {
         });
     });
 }
+
+/* ========== 6. PERBESAR SERTIFIKAT ========== */
+const lihat = document.getElementById("lihat");
+document.querySelectorAll(".perbesar").forEach((tautan) => {
+    tautan.addEventListener("click", (e) => {
+        if (e.metaKey || e.ctrlKey) return;   // biarkan buka di tab baru
+        e.preventDefault();
+        const asal = tautan.querySelector("img");
+        const besar = lihat.querySelector("img");
+        besar.src = asal.src;
+        besar.alt = asal.alt;
+        lihat.showModal();
+    });
+});
+document.getElementById("tutup-lihat").addEventListener("click", () => lihat.close());
+lihat.addEventListener("click", (e) => {
+    if (e.target === lihat) lihat.close();   // klik di luar gambar
+});
